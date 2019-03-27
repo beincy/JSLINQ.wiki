@@ -47,3 +47,48 @@ for(let a of myList){
 console.log(a.name);
 }
 ```
+
+## Any
+Tests for  one or more elements；
+```
+console.log(enumerables.any());
+```
+
+## Take
+Gets the specified number of elements;
+```
+let myList= enumerables.take(1);
+for(let a of myList){
+console.log(a.name);
+}
+```
+
+## Exist
+Test whether the target exists;
+```
+console.log(enumerables.exist(w=>w>6));
+```
+
+## Contains
+Test whether the target exists;
+```
+console.log(enumerables.contains(6));
+```
+
+## Remove
+Remove a or more target element;
+```
+let myList= enumerables.remove(w=>w>5);
+for(let a of myList){
+console.log(a);
+}
+```
+
+## RemoveAll
+Remove all target element;
+```
+let myList= enumerables.removeAll(w=>w>5);
+for(let a of myList){
+console.log(a);
+}
+```
